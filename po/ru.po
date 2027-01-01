@@ -867,7 +867,7 @@ msgstr "При удалении программы дополнительные 
 
 #: src/safe_disk_cleaner/scanners.py:255
 msgid "Usually. Nothing you installed yourself is in this list — only things the package manager installed as dependencies and now considers orphaned. Rarely, you use one of them directly (for example a command-line tool); if you recognise something you use, leave it unchecked."
-msgstr ""
+msgstr "Обычно да. В этом списке нет программ, которые вы устанавливали самостоятельно: здесь только зависимости, установленные менеджером пакетов и теперь считающиеся осиротевшими. Иногда вы можете использовать такую программу напрямую (например, утилиту командной строки). Если узнаёте нужный пакет, не отмечайте его."
 
 #: src/safe_disk_cleaner/scanners.py:256
 msgid "Removes exactly the selected packages. On APT systems it first does a dry run and stops if APT would remove anything that is not in your selection."
@@ -891,7 +891,7 @@ msgstr "Старые ядра, которые APT также собираетс�
 
 #: src/safe_disk_cleaner/scanners.py:328
 msgid "No supported package manager (APT, DNF, pacman) was found."
-msgstr ""
+msgstr "Не найден поддерживаемый менеджер пакетов (APT, DNF или pacman)."
 
 #: src/safe_disk_cleaner/scanners.py:335
 msgid "{arg0} packages"
@@ -1274,7 +1274,7 @@ msgstr "Приложение Flatpak {arg0} · ~/.var/app/{arg1}/cache"
 
 #: src/safe_disk_cleaner/scanners.py:916 src/safe_disk_cleaner/scanners.py:936
 msgid "{arg0} is running — close it, then scan again."
-msgstr ""
+msgstr "{arg0} запущено — закройте приложение и выполните сканирование снова."
 
 #: src/safe_disk_cleaner/scanners.py:933
 msgid "Snap app · ~/snap/{arg0}/common/.cache"
