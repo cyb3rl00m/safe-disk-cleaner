@@ -628,11 +628,11 @@ msgstr "Не выполнено в целях безопасности: {arg0}"
 
 #: src/safe_disk_cleaner/main.py:12
 msgid "{arg0} {arg1}\n\nUsage:\n  safe-disk-cleaner            open the app\n  safe-disk-cleaner --report   scan and print what could be cleaned (changes nothing)\n  safe-disk-cleaner --version\n"
-msgstr ""
+msgstr "{arg0} {arg1}\n\nИспользование:\n  safe-disk-cleaner            открыть приложение\n  safe-disk-cleaner --report   просканировать систему и вывести список того, что можно очистить (без изменений)\n  safe-disk-cleaner --version  показать версию\n"
 
 #: src/safe_disk_cleaner/main.py:32
 msgid "{arg0} needs GTK 4 and libadwaita for Python ({arg1}).\nOn Ubuntu/Debian:  sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1\nOn Fedora:         sudo dnf install python3-gobject gtk4 libadwaita\nOn Arch:           sudo pacman -S python-gobject gtk4 libadwaita"
-msgstr ""
+msgstr "Для работы {arg0} требуются GTK 4 и libadwaita для Python ({arg1}).\nВ Ubuntu/Debian:  sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1\nВ Fedora:         sudo dnf install python3-gobject gtk4 libadwaita\nВ Arch:           sudo pacman -S python-gobject gtk4 libadwaita"
 
 #: src/safe_disk_cleaner/model.py:12
 msgid "Safe"
@@ -660,11 +660,11 @@ msgstr "Здесь может находиться то, что вам ещё н
 
 #: src/safe_disk_cleaner/policy.py:222
 msgid "paccache -rk2   (keeps the 2 newest versions of each package)"
-msgstr ""
+msgstr "paccache -rk2   (сохраняет две самые новые версии каждого пакета)"
 
 #: src/safe_disk_cleaner/policy.py:223
 msgid "paccache -ruk0  (removes cached packages that are not installed)"
-msgstr ""
+msgstr "paccache -ruk0  (удаляет из кэша пакеты, которые не установлены)"
 
 #: src/safe_disk_cleaner/policy.py:256
 msgid "… and {arg0} more files"
@@ -672,15 +672,15 @@ msgstr "… и ещё файлов: {arg0}"
 
 #: src/safe_disk_cleaner/report.py:20
 msgid "Safe Disk Cleaner — report for {arg0}  (nothing is changed)\n"
-msgstr ""
+msgstr "Safe Disk Cleaner — отчёт для {arg0} (изменений не внесено)\n"
 
 #: src/safe_disk_cleaner/report.py:22
 msgid "  {arg0:<12} {arg1:>9} used of {arg2:>9} ({arg3}%)"
-msgstr ""
+msgstr "  {arg0:<12} занято {arg1:>9} из {arg2:>9} ({arg3}%)"
 
 #: src/safe_disk_cleaner/report.py:31
 msgid "{arg0}: not needed here — {arg1}"
-msgstr ""
+msgstr "{arg0}: здесь не требуется — {arg1}"
 
 #: src/safe_disk_cleaner/report.py:38
 msgid "WARNING: "
@@ -708,7 +708,7 @@ msgstr "Совет"
 
 #: src/safe_disk_cleaner/report.py:55
 msgid "      … and {arg0} more"
-msgstr ""
+msgstr "      … и ещё: {arg0}"
 
 #: src/safe_disk_cleaner/report.py:57
 msgid "Total that could be freed: {arg0}"
@@ -716,7 +716,7 @@ msgstr "Всего можно освободить: {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:46
 msgid "%d %b %Y"
-msgstr ""
+msgstr "%d %b %Y"
 
 #: src/safe_disk_cleaner/scanners.py:52
 msgid "today"
@@ -732,35 +732,35 @@ msgstr "{arg0} дн. назад"
 
 #: src/safe_disk_cleaner/scanners.py:73
 msgid "The kernel is the core of Linux. A kernel update does not replace the old kernel — it installs a complete new one next to it, so you can still start the previous version from the boot menu if the new one causes problems."
-msgstr ""
+msgstr "Ядро — основа Linux. Обновление не заменяет старое ядро, а устанавливает рядом с ним новое. Поэтому, если новая версия вызовет проблемы, вы сможете загрузить предыдущую из меню загрузки."
 
 #: src/safe_disk_cleaner/scanners.py:74
 msgid "Every kernel update adds roughly 300–500 MB (the kernel, its drivers and headers). Old ones are only removed when someone runs “apt autoremove”, so they pile up. On computers with a separate /boot partition they can even fill it up and make updates fail."
-msgstr ""
+msgstr "Каждое обновление ядра добавляет примерно 300–500 МБ (само ядро, его драйверы и заголовочные файлы). Старые версии удаляются только при запуске «apt autoremove», поэтому постепенно накапливаются. На компьютерах с отдельным разделом /boot они могут заполнить его и помешать установке обновлений."
 
 #: src/safe_disk_cleaner/scanners.py:75
 msgid "Yes, because of two rules this app always follows: it never touches the kernel you are running right now, and it always keeps at least two kernels — the newest one plus one fallback. Only versions older than those are offered."
-msgstr ""
+msgstr "Да. Приложение всегда соблюдает два правила: никогда не трогает используемое сейчас ядро и сохраняет как минимум две версии — самую новую и одну резервную. Предлагаются только более старые версии."
 
 #: src/safe_disk_cleaner/scanners.py:76
 msgid "Removes all packages of the selected kernel versions with “apt-get purge”. First it asks APT for a dry run, and if APT would remove anything else than what you see here, it stops."
-msgstr ""
+msgstr "Удаляет все пакеты выбранных версий ядра с помощью «apt-get purge». Сначала приложение выполняет пробный запуск APT. Если APT собирается удалить что-либо помимо показанного здесь, операция прекращается."
 
 #: src/safe_disk_cleaner/scanners.py:77
 msgid "After a kernel update, restart your computer before cleaning so the new kernel is the one in use."
-msgstr ""
+msgstr "После обновления ядра перезагрузите компьютер перед очисткой, чтобы начала использоваться новая версия."
 
 #: src/safe_disk_cleaner/scanners.py:82 src/safe_disk_cleaner/scanners.py:1030
 msgid "Old kernels"
-msgstr ""
+msgstr "Старые ядра"
 
 #: src/safe_disk_cleaner/scanners.py:86
 msgid "Only needed on Debian/Ubuntu-based systems. Fedora keeps just the 3 newest kernels automatically, and Arch keeps only one."
-msgstr ""
+msgstr "Нужно только в системах на базе Debian/Ubuntu. Fedora автоматически сохраняет три самые новые версии ядра, а Arch — только одну."
 
 #: src/safe_disk_cleaner/scanners.py:90
 msgid "Could not read the list of installed packages (dpkg-query failed)."
-msgstr ""
+msgstr "Не удалось прочитать список установленных пакетов (ошибка dpkg-query)."
 
 #: src/safe_disk_cleaner/scanners.py:113
 msgid "running now"
@@ -784,11 +784,11 @@ msgstr "Всегда сохраняется: "
 
 #: src/safe_disk_cleaner/scanners.py:122
 msgid ". If you deliberately keep an older kernel as a backup, untick it below — or protect it for good with “sudo apt-mark hold linux-image-<version>-generic”."
-msgstr ""
+msgstr ". Если вы специально сохраняете старое ядро в качестве резервного, снимите с него отметку ниже или навсегда защитите его командой «sudo apt-mark hold linux-image-<version>-generic»."
 
 #: src/safe_disk_cleaner/scanners.py:125
 msgid "A newer kernel ({arg0}) is installed, but you are still running {arg1}. Restart the computer, then scan again — you will probably be able to remove one more kernel."
-msgstr ""
+msgstr "Установлено более новое ядро ({arg0}), но сейчас используется {arg1}. Перезагрузите компьютер и запустите сканирование снова — возможно, после этого можно будет удалить ещё одно ядро."
 
 #: src/safe_disk_cleaner/scanners.py:132
 msgid "Linux kernel {arg0}"
@@ -800,23 +800,23 @@ msgstr "Пакетов {arg0}: "
 
 #: src/safe_disk_cleaner/scanners.py:144
 msgid "Your /boot partition is {arg0}% full. Old kernels are the usual cause, and a full /boot makes kernel updates fail."
-msgstr ""
+msgstr "Раздел /boot заполнен на {arg0}%. Обычно причина — старые ядра. Если /boot заполнится полностью, обновление ядра завершится ошибкой."
 
 #: src/safe_disk_cleaner/scanners.py:165
 msgid "Before {arg0} installs or updates software, it downloads the package files and keeps a copy in {arg1}."
-msgstr ""
+msgstr "Перед установкой или обновлением программ {arg0} загружает файлы пакетов и сохраняет их копии в {arg1}."
 
 #: src/safe_disk_cleaner/scanners.py:166
 msgid "Once the software is installed these copies are not needed anymore, but some update tools keep them until somebody cleans up. After months of updates this can reach hundreds of MB or more."
-msgstr ""
+msgstr "После установки программы эти копии больше не нужны, но некоторые инструменты обновления хранят их, пока кто-нибудь не очистит кэш. За несколько месяцев обновлений там могут накопиться сотни мегабайт и даже больше."
 
 #: src/safe_disk_cleaner/scanners.py:167
 msgid "Yes. Your installed programs never use these files. The only downside: if you reinstall the exact same version of something, it is downloaded again."
-msgstr ""
+msgstr "Да. Установленные программы никогда не используют эти файлы. Единственный недостаток: если вы повторно установите ту же версию программы, её придётся загрузить заново."
 
 #: src/safe_disk_cleaner/scanners.py:168
 msgid "Runs “{arg0}”."
-msgstr ""
+msgstr "Выполняет команду «{arg0}»."
 
 #: src/safe_disk_cleaner/scanners.py:170 src/safe_disk_cleaner/scanners.py:1031
 msgid "Downloaded update files"
@@ -824,22 +824,22 @@ msgstr "Загруженные файлы обновлений"
 
 #: src/safe_disk_cleaner/scanners.py:174
 msgid "No supported package manager (APT, DNF, pacman, zypper) was found."
-msgstr ""
+msgstr "Не найден поддерживаемый менеджер пакетов (APT, DNF, pacman или zypper)."
 
 #: src/safe_disk_cleaner/scanners.py:182
 msgid "{n} downloaded package file (.deb)"
 msgid_plural "{n} downloaded package files (.deb)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Загружен файл пакета (.deb): {n}"
+msgstr[1] "Загружено файла пакета (.deb): {n}"
+msgstr[2] "Загружено файлов пакета (.deb): {n}"
 
 #: src/safe_disk_cleaner/scanners.py:186
 msgid " + APT's quick-lookup files (rebuilt automatically)"
-msgstr ""
+msgstr " + файлы быстрого поиска APT (создаются заново автоматически)"
 
 #: src/safe_disk_cleaner/scanners.py:195
 msgid "{arg0} downloaded package files (.rpm)"
-msgstr ""
+msgstr "Загруженные файлы пакетов (.rpm): {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:200 src/safe_disk_cleaner/scanners.py:218
 msgid "Downloaded package files"
@@ -847,7 +847,7 @@ msgstr "Загруженные файлы пакетов"
 
 #: src/safe_disk_cleaner/scanners.py:202
 msgid "Install “pacman-contrib” (it provides paccache) so old packages can be removed safely while keeping the newest versions for downgrades."
-msgstr ""
+msgstr "Установите «pacman-contrib» (в него входит paccache), чтобы безопасно удалять старые пакеты из кэша, сохраняя последние версии для отката."
 
 #: src/safe_disk_cleaner/scanners.py:211
 msgid "Older versions of packages (the 2 newest of each are kept for downgrades)"
@@ -859,11 +859,11 @@ msgstr "Кэш загрузок уже пуст."
 
 #: src/safe_disk_cleaner/scanners.py:253
 msgid "Packages that were installed automatically because another program needed them — libraries and helpers. The program that needed them has since been removed or doesn't need them anymore."
-msgstr ""
+msgstr "Пакеты, установленные автоматически в качестве зависимостей другой программы — библиотеки и вспомогательные компоненты. Программа, которой они требовались, уже удалена или больше в них не нуждается."
 
 #: src/safe_disk_cleaner/scanners.py:254
 msgid "When you uninstall a program, the extra packages it pulled in stay behind until someone removes them (“apt autoremove”)."
-msgstr ""
+msgstr "При удалении программы дополнительные пакеты, установленные вместе с ней, остаются в системе, пока их не удалят (например, командой «apt autoremove»)."
 
 #: src/safe_disk_cleaner/scanners.py:255
 msgid "Usually. Nothing you installed yourself is in this list — only things the package manager installed as dependencies and now considers orphaned. Rarely, you use one of them directly (for example a command-line tool); if you recognise something you use, leave it unchecked."
@@ -871,11 +871,11 @@ msgstr ""
 
 #: src/safe_disk_cleaner/scanners.py:256
 msgid "Removes exactly the selected packages. On APT systems it first does a dry run and stops if APT would remove anything that is not in your selection."
-msgstr ""
+msgstr "Удаляет только выбранные пакеты. В системах с APT сначала выполняется пробный запуск. Если APT собирается удалить что-либо, чего нет в вашем списке, операция прекращается."
 
 #: src/safe_disk_cleaner/scanners.py:257
 msgid "To keep a package that shows up here for good, mark it as installed by you: sudo apt-mark manual <package>"
-msgstr ""
+msgstr "Чтобы навсегда сохранить пакет из этого списка, отметьте его как установленный вручную: sudo apt-mark manual <package>"
 
 #: src/safe_disk_cleaner/scanners.py:272 src/safe_disk_cleaner/scanners.py:1032
 msgid "Packages no longer needed"
@@ -883,11 +883,11 @@ msgstr "Больше не нужные пакеты"
 
 #: src/safe_disk_cleaner/scanners.py:280
 msgid "APT could not be asked which packages are unused."
-msgstr ""
+msgstr "Не удалось получить от APT список неиспользуемых пакетов."
 
 #: src/safe_disk_cleaner/scanners.py:298
 msgid "Old kernels that APT would also remove are listed under “Old kernels” instead."
-msgstr ""
+msgstr "Старые ядра, которые APT также собирается удалить, перечислены отдельно в разделе «Старые ядра»."
 
 #: src/safe_disk_cleaner/scanners.py:328
 msgid "No supported package manager (APT, DNF, pacman) was found."
@@ -895,11 +895,11 @@ msgstr ""
 
 #: src/safe_disk_cleaner/scanners.py:335
 msgid "{arg0} packages"
-msgstr ""
+msgstr "Пакетов: {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:337
 msgid "This list looks unusual ({arg0}). That normally happens after a “meta-package” such as ubuntu-desktop was removed: the package manager then thinks everything it brought in is no longer needed. Do NOT clean this unless you know why it happened. To keep packages, run: sudo apt-mark manual <package>"
-msgstr ""
+msgstr "Этот список выглядит необычно ({arg0}). Такое обычно происходит после удаления метапакета, например ubuntu-desktop: менеджер пакетов начинает считать ненужными все пакеты, которые тот установил. НЕ очищайте этот список, если не понимаете причину. Чтобы сохранить пакеты, выполните: sudo apt-mark manual <package>"
 
 #: src/safe_disk_cleaner/scanners.py:343
 msgid "No description"
@@ -915,23 +915,23 @@ msgstr "Осиротевших пакетов нет — удалять нече
 
 #: src/safe_disk_cleaner/scanners.py:361
 msgid "Snap apps (on Ubuntu for example Firefox, Thunderbird and the Snap Store) are stored as compressed images. When a snap updates, the previous version is kept on disk — disabled — so you can go back with “snap revert” if the update breaks something."
-msgstr ""
+msgstr "Приложения Snap (например, Firefox, Thunderbird и Snap Store в Ubuntu) хранятся в виде сжатых образов. При обновлении Snap предыдущая версия остаётся на диске в отключённом состоянии. Если обновление что-то сломает, вы сможете вернуться к ней командой «snap revert»."
 
 #: src/safe_disk_cleaner/scanners.py:362
 msgid "snapd keeps 2 versions of every snap by default (3 on some systems). Big snaps such as GNOME platform runtimes, browsers or Steam waste hundreds of MB per old version."
-msgstr ""
+msgstr "По умолчанию snapd хранит две версии каждого Snap (в некоторых системах — три). Старые версии крупных пакетов, таких как среды GNOME, браузеры или Steam, могут занимать сотни мегабайт каждая."
 
 #: src/safe_disk_cleaner/scanners.py:363
 msgid "Yes. Only DISABLED versions are listed — they are not running and not used by anything. You only lose the option to roll back to that exact version (together with that old version's data snapshot)."
-msgstr ""
+msgstr "Да. В списке отображаются только ОТКЛЮЧЁННЫЕ версии — они не запущены и ничем не используются. Вы потеряете только возможность откатиться именно к этой версии (вместе со снимком её данных)."
 
 #: src/safe_disk_cleaner/scanners.py:364
 msgid "Runs “snap remove <name> --revision=<number>” for each selected old version."
-msgstr ""
+msgstr "Для каждой выбранной старой версии выполняет команду «snap remove <name> --revision=<number>»."
 
 #: src/safe_disk_cleaner/scanners.py:365
 msgid "Below you can choose how many versions snapd keeps from now on. 2 is the lowest value snapd allows (the current one plus one to roll back to)."
-msgstr ""
+msgstr "Ниже можно выбрать, сколько версий snapd будет сохранять в дальнейшем. Минимальное допустимое значение — 2 (текущая версия и одна предыдущая для отката)."
 
 #: src/safe_disk_cleaner/scanners.py:370 src/safe_disk_cleaner/scanners.py:1033
 msgid "Old Snap versions"
@@ -951,7 +951,7 @@ msgstr "Не удалось связаться с snapd (запущена ли �
 
 #: src/safe_disk_cleaner/scanners.py:392
 msgid "{arg0} — old version {arg1}"
-msgstr ""
+msgstr "{arg0} — старая версия {arg1}"
 
 #: src/safe_disk_cleaner/scanners.py:393
 msgid "Revision {arg0} · disabled, only kept so you could roll back"
@@ -959,7 +959,7 @@ msgstr "Ревизия {arg0} · отключена и сохранена тол
 
 #: src/safe_disk_cleaner/scanners.py:400
 msgid "No old snap versions are stored."
-msgstr ""
+msgstr "Старые версии Snap не сохранены."
 
 #: src/safe_disk_cleaner/scanners.py:407
 msgid "Versions snapd keeps of each snap"
@@ -967,95 +967,95 @@ msgstr "Количество версий каждого Snap, сохраняе�
 
 #: src/safe_disk_cleaner/scanners.py:408 src/safe_disk_cleaner/scanners.py:616
 msgid "Currently: {arg0}"
-msgstr ""
+msgstr "Сейчас: {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:409
 msgid "2 — current + 1 to roll back (smallest)"
-msgstr ""
+msgstr "2 — текущая и одна для отката (минимум)"
 
 #: src/safe_disk_cleaner/scanners.py:409
 msgid "3 versions"
-msgstr ""
+msgstr "3 версии"
 
 #: src/safe_disk_cleaner/scanners.py:419
 msgid "Flatpak apps don't use your system's libraries. They run on shared “runtimes” (for example GNOME 48, KDE 6 or Freedesktop 24.08), plus extras such as translations and graphics drivers. When your apps move to a newer runtime, the old one is left behind."
-msgstr ""
+msgstr "Приложения Flatpak не используют системные библиотеки. Они работают на общих «средах выполнения» (например, GNOME 48, KDE 6 или Freedesktop 24.08), а также используют дополнительные компоненты — переводы и графические драйверы. Когда приложения переходят на новую среду выполнения, старая остаётся в системе."
 
 #: src/safe_disk_cleaner/scanners.py:420
 msgid "Runtimes are big — often 300 MB to 1 GB each — and Flatpak doesn't remove the old ones by itself."
-msgstr ""
+msgstr "Среды выполнения занимают много места — обычно от 300 МБ до 1 ГБ каждая. Flatpak не удаляет старые версии автоматически."
 
 #: src/safe_disk_cleaner/scanners.py:421
 msgid "Yes. The list comes from Flatpak itself (the same check as “flatpak uninstall --unused”): only runtimes and extensions that no installed app needs. Pinned runtimes are never included. Sizes are Flatpak's own numbers; because Flatpak shares identical files between runtimes, the space actually freed can be a little smaller."
-msgstr ""
+msgstr "Да. Список формирует сам Flatpak (та же проверка, что и в «flatpak uninstall --unused»): в него попадают только среды выполнения и расширения, которые не нужны установленным приложениям. Закреплённые среды выполнения не включаются. Размеры берутся из Flatpak; поскольку одинаковые файлы могут использоваться совместно несколькими средами, фактически освобождённое место может оказаться немного меньше."
 
 #: src/safe_disk_cleaner/scanners.py:422
 msgid "Runs “flatpak uninstall --noninteractive <runtime>” for each selected runtime. System-wide runtimes need your password, your personal ones don't. Before removing, the list is checked again."
-msgstr ""
+msgstr "Для каждой выбранной среды выполнения запускает «flatpak uninstall --noninteractive <runtime>». Для системных сред потребуется пароль, для пользовательских — нет. Перед удалением список проверяется повторно."
 
 #: src/safe_disk_cleaner/scanners.py:430
 msgid "Graphics driver for Flatpak apps"
-msgstr ""
+msgstr "Графический драйвер для приложений Flatpak"
 
 #: src/safe_disk_cleaner/scanners.py:432
 msgid "Debugging symbols (for developers)"
-msgstr ""
+msgstr "Отладочные символы (для разработчиков)"
 
 #: src/safe_disk_cleaner/scanners.py:434
 msgid "Developer kit (for building apps)"
-msgstr ""
+msgstr "Набор разработчика (для сборки приложений)"
 
 #: src/safe_disk_cleaner/scanners.py:436
 msgid "Audio/video codecs"
-msgstr ""
+msgstr "Аудио- и видеокодеки"
 
 #: src/safe_disk_cleaner/scanners.py:438
 msgid "Shared runtime"
-msgstr ""
+msgstr "Общая среда выполнения"
 
 #: src/safe_disk_cleaner/scanners.py:439
 msgid "Runtime extension"
-msgstr ""
+msgstr "Расширение среды выполнения"
 
 #: src/safe_disk_cleaner/scanners.py:488 src/safe_disk_cleaner/scanners.py:1034
 msgid "Unused Flatpak runtimes"
-msgstr ""
+msgstr "Неиспользуемые среды выполнения Flatpak"
 
 #: src/safe_disk_cleaner/scanners.py:492
 msgid "Flatpak is not installed on this system."
-msgstr ""
+msgstr "Flatpak не установлен в этой системе."
 
 #: src/safe_disk_cleaner/scanners.py:500
 msgid "your user only"
-msgstr ""
+msgstr "только для вашего пользователя"
 
 #: src/safe_disk_cleaner/scanners.py:509
 msgid "{arg0} · installed {arg1}"
-msgstr ""
+msgstr "{arg0} · установлено {arg1}"
 
 #: src/safe_disk_cleaner/scanners.py:512
 msgid "Every installed Flatpak runtime is used by an app."
-msgstr ""
+msgstr "Все установленные среды выполнения Flatpak используются приложениями."
 
 #: src/safe_disk_cleaner/scanners.py:521
 msgid "The systemd journal is the system log: messages from the kernel, services and apps — the thing you read with “journalctl” when troubleshooting crashes or errors."
-msgstr ""
+msgstr "Журнал systemd — это системный журнал событий: сообщения ядра, служб и приложений. Его просматривают командой «journalctl» при поиске причин сбоев и ошибок."
 
 #: src/safe_disk_cleaner/scanners.py:522
 msgid "By default the journal may use up to 10% of the disk (at most 4 GB) and keeps months of history. A service that logs errors over and over can fill it quickly."
-msgstr ""
+msgstr "По умолчанию журнал может занимать до 10% диска (но не более 4 ГБ) и хранить историю за несколько месяцев. Служба, которая постоянно записывает ошибки, может быстро заполнить его."
 
 #: src/safe_disk_cleaner/scanners.py:523
 msgid "Yes. Only the OLDEST archived log files are deleted until the journal is down to the size you pick. Recent logs — including everything from the current boot — are always kept. If you are investigating a problem from weeks ago, choose a bigger size or wait."
-msgstr ""
+msgstr "Да. Удаляются только САМЫЕ СТАРЫЕ архивные файлы журнала, пока его размер не достигнет выбранного значения. Недавние записи, включая все события текущего сеанса загрузки, сохраняются. Если вы разбираетесь с проблемой, возникшей несколько недель назад, выберите больший размер или отложите очистку."
 
 #: src/safe_disk_cleaner/scanners.py:524
 msgid "Runs “journalctl --vacuum-size=<size>”."
-msgstr ""
+msgstr "Выполняет команду «journalctl --vacuum-size=<size>»."
 
 #: src/safe_disk_cleaner/scanners.py:525
 msgid "Set a permanent size limit below, so the journal never grows this big again."
-msgstr ""
+msgstr "Ниже можно задать постоянное ограничение размера, чтобы журнал больше не разрастался до таких объёмов."
 
 #: src/safe_disk_cleaner/scanners.py:584 src/safe_disk_cleaner/scanners.py:1035
 msgid "System journal (logs)"
@@ -1107,19 +1107,19 @@ msgstr "Системное значение по умолчанию"
 
 #: src/safe_disk_cleaner/scanners.py:630
 msgid "When a program crashes, Linux saves a snapshot of its memory (a “core dump”), and Ubuntu's crash reporter Apport writes a crash report. Developers and crash-report tools use them to find out why the crash happened."
-msgstr ""
+msgstr "При сбое программы Linux сохраняет снимок её памяти («дамп памяти»), а средство диагностики Ubuntu Apport создаёт отчёт о сбое. Разработчики и инструменты диагностики используют эти данные, чтобы выяснить причину сбоя."
 
 #: src/safe_disk_cleaner/scanners.py:631
 msgid "Each crash can leave tens or hundreds of MB, and they are cleaned up only slowly (or never). A program that keeps crashing can fill the disk."
-msgstr ""
+msgstr "Каждый сбой может оставлять десятки или сотни мегабайт данных. Они удаляются редко, а иногда не удаляются вовсе. Постоянно аварийно завершающаяся программа может заполнить диск."
 
 #: src/safe_disk_cleaner/scanners.py:632
 msgid "Yes. They are only useful for diagnosing a crash. If you are trying to fix a crash right now, look at the newest ones first (for example with “coredumpctl list” or a crash report viewer), then clean."
-msgstr ""
+msgstr "Да. Эти данные нужны только для диагностики сбоев. Если вы сейчас пытаетесь устранить проблему, сначала изучите самые свежие отчёты (например, командой «coredumpctl list» или в программе просмотра отчётов), а затем выполните очистку."
 
 #: src/safe_disk_cleaner/scanners.py:633
 msgid "Deletes the selected files from /var/crash and /var/lib/systemd/coredump. They belong to the system, so your password is needed."
-msgstr ""
+msgstr "Удаляет выбранные файлы из /var/crash и /var/lib/systemd/coredump. Эти файлы принадлежат системе, поэтому потребуется пароль."
 
 #: src/safe_disk_cleaner/scanners.py:638 src/safe_disk_cleaner/scanners.py:1036
 msgid "Crash reports & core dumps"
@@ -1127,11 +1127,11 @@ msgstr "Отчёты о сбоях и дампы памяти"
 
 #: src/safe_disk_cleaner/scanners.py:649
 msgid "Crash report for {arg0} · {arg1}"
-msgstr ""
+msgstr "Отчёт о сбое: {arg0} · {arg1}"
 
 #: src/safe_disk_cleaner/scanners.py:660
 msgid "Core dump (memory snapshot) · {arg0}"
-msgstr ""
+msgstr "Дамп памяти (снимок памяти процесса) · {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:665
 msgid "No crash reports or core dumps are stored."
@@ -1139,19 +1139,19 @@ msgstr "Отчёты о сбоях и дампы памяти отсутству
 
 #: src/safe_disk_cleaner/scanners.py:681
 msgid "Classic text logs in /var/log (syslog, kern.log, auth.log, dpkg.log …). Every week or so a tool called logrotate renames the current log to “.1” and compresses older ones (“.2.gz”, “.3.gz” …)."
-msgstr ""
+msgstr "Обычные текстовые журналы в /var/log (syslog, kern.log, auth.log, dpkg.log и другие). Примерно раз в неделю утилита logrotate переименовывает текущий журнал в «.1» и сжимает более старые файлы («.2.gz», «.3.gz» и т. д.)."
 
 #: src/safe_disk_cleaner/scanners.py:682
 msgid "Old copies are kept for several weeks. Usually small, but a noisy program can create big ones."
-msgstr ""
+msgstr "Старые копии хранятся несколько недель. Обычно они небольшие, но программа, создающая много записей, может сильно увеличить их размер."
 
 #: src/safe_disk_cleaner/scanners.py:683
 msgid "Yes. Only old, rotated copies are deleted. The current log files that are still being written to are never touched."
-msgstr ""
+msgstr "Да. Удаляются только старые ротированные копии. Текущие файлы журналов, в которые ещё записываются данные, не затрагиваются."
 
 #: src/safe_disk_cleaner/scanners.py:684
 msgid "Deletes old copies such as syslog.1, kern.log.2.gz or messages-20261001 from /var/log."
-msgstr ""
+msgstr "Удаляет из /var/log старые копии, например syslog.1, kern.log.2.gz или messages-20261001."
 
 #: src/safe_disk_cleaner/scanners.py:689 src/safe_disk_cleaner/scanners.py:1037
 msgid "Old log files"
@@ -1164,9 +1164,9 @@ msgstr "Старые ротированные файлы журналов"
 #: src/safe_disk_cleaner/scanners.py:709
 msgid "{n} file in /var/log"
 msgid_plural "{n} files in /var/log"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{n} файл в /var/log"
+msgstr[1] "{n} файла в /var/log"
+msgstr[2] "{n} файлов в /var/log"
 
 #: src/safe_disk_cleaner/scanners.py:714
 msgid "No old log copies were found."
@@ -1174,23 +1174,23 @@ msgstr "Старых копий журналов не найдено."
 
 #: src/safe_disk_cleaner/scanners.py:717
 msgid "{arg0} log folders can only be read by the administrator, so a few files may not be counted."
-msgstr ""
+msgstr "Некоторые каталоги журналов ({arg0}) доступны только администратору, поэтому часть файлов могла не попасть в подсчёт."
 
 #: src/safe_disk_cleaner/scanners.py:726
 msgid "Small preview pictures that your file manager and image viewers create for photos, videos and documents, so folders can show previews instantly. They live in ~/.cache/thumbnails."
-msgstr ""
+msgstr "Небольшие изображения-предпросмотры фотографий, видео и документов, которые создают файловый менеджер и просмотрщики изображений. Благодаря им миниатюры в каталогах отображаются мгновенно. Они хранятся в ~/.cache/thumbnails."
 
 #: src/safe_disk_cleaner/scanners.py:727
 msgid "Previews are never cleaned up automatically — not even when you delete the original file. After years of photos, downloads and USB sticks, this folder can grow to several GB."
-msgstr ""
+msgstr "Миниатюры никогда не очищаются автоматически, даже если исходный файл удалён. За годы работы с фотографиями, загрузками и USB-накопителями этот каталог может разрастись до нескольких гигабайт."
 
 #: src/safe_disk_cleaner/scanners.py:728
 msgid "Yes. This app reads every preview to find out which file it belongs to, so it can delete only the previews of files that no longer exist and keep the useful ones. Previews of files on USB drives that aren't plugged in right now are kept."
-msgstr ""
+msgstr "Да. Приложение проверяет каждую миниатюру, чтобы определить, к какому файлу она относится. Удаляются только миниатюры файлов, которых больше нет, а нужные сохраняются. Миниатюры файлов на USB-накопителях, которые сейчас не подключены, также сохраняются."
 
 #: src/safe_disk_cleaner/scanners.py:729
 msgid "Deletes the selected preview images from ~/.cache/thumbnails. No password needed."
-msgstr ""
+msgstr "Удаляет выбранные миниатюры из ~/.cache/thumbnails. Пароль не требуется."
 
 #: src/safe_disk_cleaner/scanners.py:788 src/safe_disk_cleaner/scanners.py:1038
 msgid "Picture previews"
@@ -1202,7 +1202,7 @@ msgstr "Миниатюры файлов, которых больше нет"
 
 #: src/safe_disk_cleaner/scanners.py:821
 msgid "{arg0} previews of deleted or moved files — useless now"
-msgstr ""
+msgstr "Миниатюр удалённых или перемещённых файлов: {arg0} — они больше не нужны"
 
 #: src/safe_disk_cleaner/scanners.py:826
 msgid "All other previews"
@@ -1210,11 +1210,11 @@ msgstr "Все остальные миниатюры"
 
 #: src/safe_disk_cleaner/scanners.py:827
 msgid "{arg0} previews of files you still have. Your file manager recreates them as you browse — photo folders will be slow to show previews at first"
-msgstr ""
+msgstr "Миниатюр файлов, которые у вас ещё есть: {arg0}. Файловый менеджер создаст их заново при просмотре каталогов — сначала миниатюры фотографий будут появляться медленнее."
 
 #: src/safe_disk_cleaner/scanners.py:831
 msgid "{arg0} previews belong to drives that aren't plugged in; they are kept as “other previews”."
-msgstr ""
+msgstr "Миниатюры с {arg0} относятся к неподключённым сейчас дискам; они сохраняются в категории «прочие миниатюры»."
 
 #: src/safe_disk_cleaner/scanners.py:833
 msgid "There are no stored previews."
@@ -1222,19 +1222,19 @@ msgstr "Сохранённых миниатюр нет."
 
 #: src/safe_disk_cleaner/scanners.py:842
 msgid "~/.cache is the folder where programs keep temporary data they can rebuild: downloads, compiled shaders, web caches, search indexes. Your documents, photos and settings are never stored here."
-msgstr ""
+msgstr "Каталог ~/.cache предназначен для временных данных, которые программы могут создать заново: загрузок, скомпилированных шейдеров, веб-кэша и поисковых индексов. Ваши документы, фотографии и настройки здесь не хранятся."
 
 #: src/safe_disk_cleaner/scanners.py:843
 msgid "Programs may fill it freely, and many never clean up after themselves. Programs you uninstalled often leave their cache behind forever."
-msgstr ""
+msgstr "Программы могут свободно заполнять этот каталог, и многие из них не очищают его за собой. После удаления программ их кэш часто остаётся навсегда."
 
 #: src/safe_disk_cleaner/scanners.py:844
 msgid "Usually. Every folder is explained below and has its own risk label. In the worst case a program is slower the first time or downloads something again. Programs that are running right now are locked, so you can't break them while they're in use."
-msgstr ""
+msgstr "Обычно да. Ниже описан каждый каталог и указана степень риска. В худшем случае программа при следующем запуске будет работать медленнее или загрузит данные повторно. Запущенные в данный момент программы заблокированы для очистки, поэтому их работа не будет нарушена."
 
 #: src/safe_disk_cleaner/scanners.py:845
 msgid "Deletes the selected folders inside ~/.cache. No password needed."
-msgstr ""
+msgstr "Удаляет выбранные каталоги внутри ~/.cache. Пароль не требуется."
 
 #: src/safe_disk_cleaner/scanners.py:852 src/safe_disk_cleaner/scanners.py:1039
 msgid "App caches in your home"
@@ -1242,27 +1242,27 @@ msgstr "Кэши приложений в домашнем каталоге"
 
 #: src/safe_disk_cleaner/scanners.py:875
 msgid "“{arg0}” is running — close it, then scan again."
-msgstr ""
+msgstr "«{arg0}» запущено — закройте приложение и выполните сканирование снова."
 
 #: src/safe_disk_cleaner/scanners.py:879
 msgid "{arg0} small folders (under 1 MB each) are not listed."
-msgstr ""
+msgstr "Небольшие каталоги ({arg0}, каждый менее 1 МБ) не показаны."
 
 #: src/safe_disk_cleaner/scanners.py:888
 msgid "Apps installed as Flatpak or Snap are sandboxed, so they keep their own private cache instead of using ~/.cache — Flatpak apps in ~/.var/app/<app>/cache, Snap apps in ~/snap/<app>/common/.cache."
-msgstr ""
+msgstr "Приложения Flatpak и Snap работают в изолированной среде и хранят собственный кэш отдельно от ~/.cache: приложения Flatpak — в ~/.var/app/<app>/cache, приложения Snap — в ~/snap/<app>/common/.cache."
 
 #: src/safe_disk_cleaner/scanners.py:889
 msgid "Just like normal caches, nothing cleans them up automatically."
-msgstr ""
+msgstr "Как и обычные кэши, они не очищаются автоматически."
 
 #: src/safe_disk_cleaner/scanners.py:890
 msgid "Usually. Same as other caches: the app may be a bit slower the first time afterwards. Your settings and files of these apps are stored elsewhere and are not touched. Running apps are locked."
-msgstr ""
+msgstr "Обычно да. Как и в случае с другими кэшами, при первом запуске после очистки приложение может работать немного медленнее. Настройки и файлы этих приложений хранятся в другом месте и не затрагиваются. Запущенные приложения заблокированы для очистки."
 
 #: src/safe_disk_cleaner/scanners.py:891
 msgid "Deletes the cache folder of each selected app. No password needed."
-msgstr ""
+msgstr "Удаляет каталог кэша каждого выбранного приложения. Пароль не требуется."
 
 #: src/safe_disk_cleaner/scanners.py:896 src/safe_disk_cleaner/scanners.py:1040
 msgid "Flatpak & Snap app caches"
@@ -1270,7 +1270,7 @@ msgstr "Кэши приложений Flatpak и Snap"
 
 #: src/safe_disk_cleaner/scanners.py:913
 msgid "Flatpak app {arg0} · ~/.var/app/{arg1}/cache"
-msgstr ""
+msgstr "Приложение Flatpak {arg0} · ~/.var/app/{arg1}/cache"
 
 #: src/safe_disk_cleaner/scanners.py:916 src/safe_disk_cleaner/scanners.py:936
 msgid "{arg0} is running — close it, then scan again."
@@ -1278,31 +1278,31 @@ msgstr ""
 
 #: src/safe_disk_cleaner/scanners.py:933
 msgid "Snap app · ~/snap/{arg0}/common/.cache"
-msgstr ""
+msgstr "Приложение Snap · ~/snap/{arg0}/common/.cache"
 
 #: src/safe_disk_cleaner/scanners.py:941
 msgid "No Flatpak or Snap apps have stored anything in your home folder."
-msgstr ""
+msgstr "Приложения Flatpak и Snap не сохранили данных в вашем домашнем каталоге."
 
 #: src/safe_disk_cleaner/scanners.py:943
 msgid "{arg0} apps with caches under 1 MB are not listed."
-msgstr ""
+msgstr "Приложения с кэшем менее 1 МБ ({arg0}) не показаны."
 
 #: src/safe_disk_cleaner/scanners.py:952
 msgid "Files you delete in the file manager aren't really gone — they are moved to the Trash so you can restore them."
-msgstr ""
+msgstr "Файлы, удалённые в файловом менеджере, на самом деле не исчезают — они перемещаются в корзину, откуда их можно восстановить."
 
 #: src/safe_disk_cleaner/scanners.py:953
 msgid "The Trash only empties when you empty it. Deleted videos, downloads and ISO files can quietly take many GB."
-msgstr ""
+msgstr "Корзина не очищается сама по себе. Удалённые видео, загрузки и ISO-образы могут незаметно занимать много гигабайт."
 
 #: src/safe_disk_cleaner/scanners.py:954
 msgid "Review first: once emptied, these files can't be restored. Each item shows where it came from and when you deleted it."
-msgstr ""
+msgstr "Сначала проверьте содержимое: после очистки корзины восстановить эти файлы не удастся. Для каждого элемента указано исходное расположение и дата удаления."
 
 #: src/safe_disk_cleaner/scanners.py:955
 msgid "Permanently deletes the selected items from your Trash (including Trash folders on other drives)."
-msgstr ""
+msgstr "Безвозвратно удаляет выбранные элементы из корзины (включая корзины на других дисках)."
 
 #: src/safe_disk_cleaner/scanners.py:970 src/safe_disk_cleaner/scanners.py:1041
 msgid "Trash"
@@ -1314,11 +1314,11 @@ msgstr "неизвестное расположение"
 
 #: src/safe_disk_cleaner/scanners.py:996
 msgid "From {arg0}"
-msgstr ""
+msgstr "Из: {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:996
 msgid " · deleted {arg0}"
-msgstr ""
+msgstr " · удалено {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:1003
 msgid "Half-deleted leftovers"
@@ -1330,7 +1330,7 @@ msgstr "Файлы, удаление которых файловый менед�
 
 #: src/safe_disk_cleaner/scanners.py:1017
 msgid "{arg0} smaller items"
-msgstr ""
+msgstr "Мелких элементов: {arg0}"
 
 #: src/safe_disk_cleaner/scanners.py:1018
 msgid "Everything else in the Trash"
@@ -1347,9 +1347,9 @@ msgstr "Не удалось выполнить сканирование: {arg0}"
 #: src/safe_disk_cleaner/util.py:24
 msgid "{n} byte"
 msgid_plural "{n} bytes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{n} байт"
+msgstr[1] "{n} байта"
+msgstr[2] "{n} байт"
 
 #: src/safe_disk_cleaner/window.py:162
 msgid "Scan again (Ctrl+R)"
@@ -1410,9 +1410,9 @@ msgstr "Выбрано: {arg0}"
 #: src/safe_disk_cleaner/window.py:353
 msgid "Selected: {n} item · frees about {size}"
 msgid_plural "Selected: {n} items · frees about {size}"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Выбрано: {n} элемент · освободится около {size}"
+msgstr[1] "Выбрано: {n} элемента · освободится около {size}"
+msgstr[2] "Выбрано: {n} элементов · освободится около {size}"
 
 #: src/safe_disk_cleaner/window.py:358
 msgid "Nothing selected — tick what you want to clean"
@@ -1472,7 +1472,7 @@ msgstr "Что можно очистить"
 
 #: src/safe_disk_cleaner/window.py:498
 msgid "Tick a box to clean that whole category. Click the row itself to open it, read what it is, and choose single items."
-msgstr ""
+msgstr "Отметьте флажок, чтобы очистить всю категорию. Нажмите на саму строку, чтобы открыть её, прочитать описание и выбрать отдельные элементы."
 
 #: src/safe_disk_cleaner/window.py:501
 msgid "Open “{arg0}”"
@@ -1504,7 +1504,7 @@ msgstr "EFI ( /boot/efi )"
 
 #: src/safe_disk_cleaner/window.py:528
 msgid "{arg0} used of {arg1} · {arg2} free"
-msgstr ""
+msgstr "Занято {arg0} из {arg1} · свободно {arg2}"
 
 #: src/safe_disk_cleaner/window.py:546
 msgid "Not needed on this system: "
@@ -1516,7 +1516,7 @@ msgstr "Что приложение никогда не затрагивает"
 
 #: src/safe_disk_cleaner/window.py:555
 msgid "• Your personal files — documents, photos, music, downloads, projects.\n• App settings, passwords, browser history and bookmarks.\n• The kernel you are running, and always one fallback kernel.\n• Anything you don't see listed here.\n\nNothing is deleted until you press “Clean Selected…” and confirm. You can see the exact commands before they run. Only items marked Safe are selected for you; everything else you choose yourself."
-msgstr ""
+msgstr "• Ваши личные файлы — документы, фотографии, музыка, загрузки и проекты.\n• Настройки приложений, пароли, история браузера и закладки.\n• Используемое сейчас ядро и как минимум одно резервное ядро.\n• Всё, что не отображается в этом списке.\n\nНичего не удаляется, пока вы не нажмёте «Очистить выбранное…» и не подтвердите действие. Перед выполнением можно посмотреть точные команды. Автоматически выбираются только элементы с пометкой «Безопасно»; всё остальное вы выбираете сами."
 
 #: src/safe_disk_cleaner/window.py:558
 msgid "What the labels mean"
@@ -1524,7 +1524,7 @@ msgstr "Что означают метки"
 
 #: src/safe_disk_cleaner/window.py:591
 msgid "{arg0}{arg1} can be freed"
-msgstr ""
+msgstr "Можно освободить: {arg0}{arg1}"
 
 #: src/safe_disk_cleaner/window.py:592
 msgid "Nothing to clean right now"
@@ -1556,7 +1556,7 @@ msgstr "Найдено на этом компьютере"
 
 #: src/safe_disk_cleaner/window.py:641
 msgid "Ticked items will be removed when you press “Clean Selected…”. Click a row to tick or untick it."
-msgstr ""
+msgstr "Отмеченные элементы будут удалены после нажатия «Очистить выбранное…». Нажмите на строку, чтобы установить или снять отметку."
 
 #: src/safe_disk_cleaner/window.py:643
 msgid "Select all"
@@ -1589,9 +1589,9 @@ msgstr "Сохранено: {arg0} → {arg1}"
 #: src/safe_disk_cleaner/window.py:749
 msgid "• {name}: {n} item ({size})"
 msgid_plural "• {name}: {n} items ({size})"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "• {name}: {n} элемент ({size})"
+msgstr[1] "• {name}: {n} элемент ({size})"
+msgstr[2] "• {name}: {n} элемент ({size})"
 
 #: src/safe_disk_cleaner/window.py:752
 msgid "\n\nThis can't be undone."
