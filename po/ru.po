@@ -1590,8 +1590,8 @@ msgstr "Сохранено: {arg0} → {arg1}"
 msgid "• {name}: {n} item ({size})"
 msgid_plural "• {name}: {n} items ({size})"
 msgstr[0] "• {name}: {n} элемент ({size})"
-msgstr[1] "• {name}: {n} элемент ({size})"
-msgstr[2] "• {name}: {n} элемент ({size})"
+msgstr[1] "• {name}: {n} элемента ({size})"
+msgstr[2] "• {name}: {n} элементов ({size})"
 
 #: src/safe_disk_cleaner/window.py:752
 msgid "\n\nThis can't be undone."
