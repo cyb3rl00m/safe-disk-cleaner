@@ -1,9 +1,12 @@
 [Desktop Entry]
 Name=Safe Disk Cleaner
+Name[ru]=Очистка диска Safe Disk Cleaner
 Name[es]=Safe Disk Cleaner
 GenericName=Disk Cleaner
+GenericName[ru]=Очистка диска
 GenericName[es]=Limpiador de disco
 Comment=See where disk space is wasted and learn what is safe to delete
+Comment[ru]=Узнайте, чем занято место на диске и что можно безопасно удалить
 Comment[es]=Mirá dónde se desperdicia espacio y qué es seguro borrar
 Exec=safe-disk-cleaner
 Icon=io.github.cyb3rl00m.SafeDiskCleaner
@@ -11,5 +14,6 @@ Terminal=false
 Type=Application
 Categories=GTK;System;Utility;
 Keywords=disk;space;clean;cleaner;cache;kernel;journal;snap;flatpak;thumbnails;trash;bleachbit;
+Keywords[ru]=диск;место;очистка;кэш;ядро;журнал;snap;flatpak;миниатюры;корзина;
 Keywords[es]=disco;espacio;limpiar;limpiador;caché;kernel;journal;snap;flatpak;miniaturas;papelera;bleachbit;
 StartupNotify=true
