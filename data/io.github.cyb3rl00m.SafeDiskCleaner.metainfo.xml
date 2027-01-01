@@ -4,8 +4,10 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
   <name>Safe Disk Cleaner</name>
+  <name xml:lang="ru">Очистка диска Safe Disk Cleaner</name>
   <name xml:lang="es">Safe Disk Cleaner</name>
   <summary>See where disk space is wasted and learn what is safe to delete</summary>
+  <summary xml:lang="ru">Узнайте, чем занято место на диске и что можно безопасно удалить</summary>
   <summary xml:lang="es">Mirá dónde se desperdicia espacio y qué es seguro borrar</summary>
   <description>
     <p>
